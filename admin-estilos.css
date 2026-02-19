@@ -1,0 +1,508 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html, body{
+    width: 100%;
+    height: 100%;
+}
+html{
+    scroll-behavior: smooth;
+}
+#menu{
+    width: 220px;
+    height: 100%;
+    padding-top: 30px;
+    font-family: helvetica;
+    background-color: black;
+    color: white;
+    position: fixed;
+}
+
+#menu h1{
+    font-size: 22px;
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+
+#menu h2{
+    padding-left: 20px;
+}
+
+#menu ul li{
+    list-style-type: none;
+    border-bottom: 0.5px solid rgba(220,220,220,1.00);
+}
+
+#menu ul li a{
+    text-decoration: none;
+    color: rgba(0,0,0,1.00);
+    font-size: 18px;
+    color: white;
+    line-height: 40px;
+    font-size: 16px;
+    padding-left: 25px;
+}
+
+#menu ul li a:hover{
+    color: rgb(22, 234, 14);
+}
+
+
+#menu ul li ul{
+    background-color: (50,50,50,1.00);
+    padding: 15px 0px;
+}
+
+#menu ul li ul li{
+    border-bottom: 0px;
+}
+#menu ul li ul li a{
+    padding-left: 40px;
+}
+
+#menu ul li ul li a:hover{
+    color: rgb(22, 234, 14);
+}
+
+#menu h2{
+    margin-bottom: 25px;
+}
+.container{
+    max-width: 1400px;
+    margin-left: 220px;
+    padding: 60px;
+    font-family: helvetica;
+}
+
+.container h2{
+    /*border-top: 0.5px solid rgba(220,220,220,1.00);*/
+    border-bottom: 0.5px solid rgba(220,220,220,1.00);
+    width: 100%;
+    padding: 15px 0px;
+    margin-bottom: 20px;
+}
+
+#admin-form1{
+    width: 70%;
+    display: block;
+    margin-top: 30px;
+    background-color: rgba(230,230,230,1.00);
+    margin-bottom: 20px;
+    
+}
+
+#admin-form1 fieldset{
+    border: 0px;
+    padding-bottom: 40px;
+}
+
+#admin-form1 legend{
+    background-color: #849da6;
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 30px;
+    color: white;
+}
+
+#admin-form1 label{
+    width: 40%;
+    float: left;
+    padding: 0px 40px;
+}
+
+#admin-form1 input, #admin-form1 textarea{
+    width: 40%;
+    float: left;
+    margin: 0px 40px;
+    padding-left: 10px;
+}
+
+#admin-form1 .boton{
+    width: 40%;
+    float: right;
+    margin-right: 14%;
+    height: 30px;
+    margin-left: 40px;
+    background-color: #265060;
+    color: white;
+    border: 0px;
+    cursor: pointer;
+}
+
+#admin-form1 .boton:hover{
+    background-color: #849da6;
+    color: #265060;
+}
+
+#admin-form1 select{
+    margin-left: 5%;
+}
+
+
+.tabla{
+    width: 100%;
+    font-family: helvetica;
+    line-height: 30px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.tabla th{
+    text-align: left;
+    padding: 10px;
+    background-color: rgba(50,50,50,1.00);
+    color: rgba(255,255,255,1.00);
+    text-align: center;
+}
+
+.tabla td{
+    text-align: center;
+    padding: 10px;
+    border-bottom: 0.5px solid #849da6;
+    border-right: 0.5px solid #849da6;
+    
+}
+
+.tabla .borde{
+    border-left: 0.5px solid #849da6;
+}
+
+.titulo{
+    margin-top: 30px;
+}
+
+.error{
+    color: red;
+    font-size: 20px;
+}
+.ok{
+    background-color: green;
+    padding: 25px 5px;
+    color: white;
+    font-size: 20px;
+}
+
+#admin-form1 .radios{
+    width:40%;
+    float: left;
+    display: block;
+    overflow: auto;
+    margin-left: 48%;
+}
+
+#admin-form1 .radios input{
+    margin: 0px 0px;
+    padding-left: 0px;
+    width: 0%;
+}
+
+#admin-form1 .boton2{
+    width: 40%;
+    float: right;
+    margin-right: 14%;
+    height: 30px;
+    margin-left: 40px;
+    background-color: #265060;
+    color: white;
+    border: 0px;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+#admin-form1 .boton2:hover{
+    background-color: #849da6;
+    color: #265060;
+}
+
+#admin-form1 textarea{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.col-70{
+    width: 70%;
+    float: left;
+    overflow: auto;
+    margin-top: 60px;
+    margin-bottom: 160px;
+}
+
+.col-30{
+    width: 30%;
+    float: left;
+    overflow: auto;
+    margin-top: 80px;
+}
+
+hr{
+    border: 0.25px solid rgba(150,150,150,1.00);
+    margin-bottom: 40px;
+}
+
+#tabla{
+    width: 70%;
+    font-family: helvetica;
+    line-height: 30px;
+}
+
+#tabla th{
+    text-align: left;
+    width: 20%;  
+    padding: 10px;
+    background-color: rgba(150,150,150,1.00);
+    color: rgba(255,255,255,1.00);
+    padding-left: 20px;
+}
+
+#tabla td{
+    width: 70%;
+    padding-left: 30px;
+}
+
+.foto{
+    width: 20%;
+    margin-left: 55%;
+    margin-top: 50px;
+}
+.portada{
+    width: 20%;
+}
+
+#sec-edit h3{
+    margin-bottom: 20px;
+}
+
+#sec-edit ul li{
+   list-style-type: none;
+    line-height: 22px;
+}
+#admin-form{
+    overflow: auto;
+}
+#admin-form input{
+    width: 60%;
+    height: 25px;
+}
+
+#admin-form textarea{
+    width: 60%;
+    height: 150px;
+}
+
+#admin-form .botonbuscar{
+    width: 20%;
+    height: 35px;
+    cursor: pointer;
+}
+#admin-form .botonbuscar:hover{
+    background-color: rgba(50,50,50,1.00);
+    color: white;
+}
+
+.tabla .desarrollo{
+    width: 50%;
+}
+.tabla .titular{
+    width: 20%;
+}
+
+.tabla .icono{
+    width: 10%;
+}
+.iconocom{
+    display: inline-block;
+}
+
+.paginator{
+    margin-top: 30px;
+    text-align: center;
+}
+
+.paginator a{
+    text-decoration: none;
+    color: rgba(0,0,0,1.00);
+}
+
+.negrita-pag{
+    background-color: rgba(150,150,150,1.00);
+    padding: 3px;
+    color: white;
+}
+
+.negrita-pag-otros{
+    color: rgba(50,50,50,1.00);
+    margin: 0px 4px;
+}
+
+.noticias p{
+    clear: both;
+}
+
+#form-receta{
+    width: 100%;
+    overflow: auto;
+}
+#form-receta input{
+    width: 50%;
+    height: 30px;
+    clear: both;
+}
+#form-receta select{
+    width: 50%;
+    height: 30px;
+}
+#form-receta textarea{
+    height: 100px;
+    width: 50%;
+    padding: 10px;
+}
+
+#form-receta .foto{
+    margin-left: 0px;
+    float: left;
+    overflow: auto;
+    clear: both;
+}
+
+#form-receta input[type=submit]{
+    width: 20%;
+    float: left;
+    display: block;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+#glosario{
+    width: 100%;
+    margin-top: 30px;
+            
+}
+        
+#glosario th{
+    background-color: rgba(150,150,150,1.00);
+    color: white;
+    padding: 10px;
+}
+
+#glosario th .izq{
+    width: 30%;
+}
+
+#glosario td{
+    border-bottom: 1px solid rgba(200,200,200,1.00);
+    padding: 10px;
+}
+
+.negrita-pag{
+    background-color: rgba(150,150,150,1.00);
+    padding: 3px;
+    color: white;
+}
+
+.negrita-pag-otros{
+    color: rgba(50,50,50,1.00);
+    margin: 0px 4px;
+}
+
+.not-h2{
+    margin-top: 30px;
+}
+
+#form1 .botonbuscar{
+    width: 20%;
+    height: 35px;
+    cursor: pointer;
+}
+#form1 .botonbuscar:hover{
+    background-color: rgba(50,50,50,1.00);
+    color: white;
+}
+
+.tabla .titulo{
+    width: 50%;
+}
+
+.ficha img{
+    width: 100%;
+}
+
+.margen2{
+    padding: 40px 0px;
+    border-bottom: 1px solid #dbdcde;
+    margin-bottom: 40px;
+}
+.f-titulo{
+    font-size: 25px;
+    text-align: left;
+}
+.f-tit{
+    display: inline-block;
+    font-size: 25px;
+    text-align: left;
+}
+
+.col-60{
+    text-align: left;
+    width: 60%;
+    float: left;
+    margin-right: 5%;
+    overflow: auto;
+    line-height: 25px;
+}
+.col-60 h3{
+    border-bottom: 1px solid #dbdcde;
+    padding: 10px 0px;
+}
+
+.col-35{
+    width: 35%;
+    float: left;
+    margin-bottom: 50px;
+    overflow: auto;
+}
+
+.email{
+    width: 60%;
+}
+
+.admin-ficha{
+    margin-bottom: 260px;
+}
+
+/* --------------- */
+
+footer{
+    margin-left: 220px;
+    background-color: black;
+    color: white;
+    font-family: helvetica;
+    font-size: 12px;
+    font-weight: 400;
+    text-align: center;
+    padding: 40px;
+    letter-spacing: 2px;
+    margin-top: 50px;
+    clear: both;
+}
+
+.paginador {
+	margin-top: 20px;
+	text-align: center;
+}
+
+.paginador a {
+	padding: 2px 5px;
+	text-decoration: none;
+	color: rgba(0,0,0,1.00);
+}
+
+.paginador span {
+	padding: 2px 5px;
+	background-color: rgba(0,0,0,1.00);
+	color: rgba(255,255,255,1.00);
+}
+.opacidad50{
+    opacity: 0.4;
+}

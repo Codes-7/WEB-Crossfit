@@ -1,0 +1,821 @@
+@use "themes";
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    outline: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+.container{
+    max-width: 1920px;
+    margin: 0px auto;
+}
+img{
+    width: 100%;
+}
+h1{
+    margin-left: 50px;
+}
+h3{
+    color: #000;
+    font-family: Roboto;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            font-size: 36px;
+        }
+    }
+}
+h4{
+    font-family: Roboto;
+    font-size: 30px;
+    font-style: bold;
+    font-weight: 800;
+    line-height: normal;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            font-size: 36px;
+        }
+    }
+}
+p{
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 35px;
+}
+nav{
+    display: none;
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+    padding-left: 50px;
+    justify-content: center;
+   
+    ul{
+        display: block;
+        text-align: center;
+        width: 100%;
+        list-style: none;
+       
+        a{
+            font-family:Kalam;
+            text-align: start;
+            font-size: 30px;
+            display: block;
+            padding: 20px 10px;
+            text-decoration: none;
+            color: black;
+        }
+        :hover{
+            background-color: themes.$azul;
+            color: white;
+            width: 200px;
+        }
+    }
+
+}
+#nav{
+    background-color: #a9fd2ac4;
+    position: fixed;
+    width: 100%;
+    z-index: 9999;
+}
+
+footer{
+    text-align: center;
+    align-items: center;
+    font-family: Roboto;
+    font-size: 20px;
+    height: 200px;
+    background-color: themes.$verde;
+    a{
+        text-decoration: none;
+    }
+}
+.ocultar{
+    display: none;
+}
+.txtresaltado{
+    font-family: Kalam;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            font-size: 36px;
+        }
+    }
+    }
+.h1_txtresaltado{
+    font-family: Kalam;
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            font-size: 94px;
+        }
+    }
+}
+.txtcenter{
+    text-align: center;
+    margin: auto;
+}
+.txtwhite{
+    color: white;
+}
+.btn{
+    display: block;
+    cursor: pointer;
+    position:absolute;
+    top: 5px;
+    right: 30px;
+    width: 40px;
+    position: fixed;
+}
+.btna{
+    display: inline-flex;
+    font-family: Roboto;
+    padding: 10px 10px;
+    text-align: center;
+    margin: auto;
+    text-decoration: none;
+    color: #000;
+}
+.btn1{
+    display: block; 
+    width: 275px;
+    font-family: Roboto;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px 10px;
+    background-color: themes.$verde;
+    text-align: center;
+    border: none;
+    text-decoration: none;
+    color: #000;
+    margin: auto;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            
+            font-size: 36px;
+            width: 400px;
+        }
+    }
+}
+.btn2{
+    display: block; 
+    width: 240px;
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 10px;
+    background-color: themes.$verde;
+    text-align: center;
+    border: none;
+    text-decoration: none;
+    color: #000;
+    margin: auto;
+}
+.btn3{
+    display: block; 
+    width: 150px;
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 10px;
+    background-color: themes.$azul;
+    text-align: center;
+    border: none;
+    text-decoration: none;
+    color: white;
+    margin: auto;
+}
+.btn4{
+    display: block; 
+    width: 140px;
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 10px;
+    background-color: themes.$verde;
+    text-align: center;
+    border: none;
+    text-decoration: none;
+    color: #000;
+}
+.w90{
+    width: 90%;
+    margin: auto;
+    @media only screen and (min-width: themes.$desktop){
+        &{
+            width:80%
+        }
+    }
+}
+.w90-60{
+    width: 90%;
+    margin: auto;
+    @media only screen and (min-width: themes.$desktop){
+        &{
+            width:60%
+        }
+    }
+}
+.mb20{
+    margin-bottom: 20px; 
+}
+.mb50{
+    margin-bottom: 50px; 
+}
+.mt50{
+    margin-top: 50px;
+}
+.mb20_sesion{
+    margin-bottom: 20px; 
+    @media only screen and (min-width: themes.$tablet){
+        &{
+           margin-bottom: 0px;
+        }
+    }
+}
+.pt20{
+    padding-top: 20px;
+}
+.pl20{
+    padding-left: 20px;
+}
+.pr20{
+    padding-right: 20px;
+}
+.pb20{
+    padding-bottom: 20px;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+           padding-bottom: 0px;
+        }
+    }
+}
+.p50{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.p5{
+    padding: 5px;
+}
+.p20{
+    padding: 20px auto;
+}
+.flexi{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.col-m-3{width: 25%}
+.col-m-6{width: 50%}
+.col-m-9{width: 75%}
+.col-m-12{width: 100%}
+.bcol{
+    background-color: white;
+}
+.bcol1{
+    background-color: themes.$verde;
+}
+.bcol2{
+    background-color: themes.$naranja;
+}
+.bcol3{
+    background-color: themes.$azul; 
+}
+
+/*INDEX*/
+
+.portada{
+    height: 100vh;
+    padding: 50px;
+    background-image: url("../imagenes/m_portada.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            background-image: url("../imagenes/dt_portada.jpg");
+            padding-top: 100px;
+            height: 100vh; 
+        }
+    }
+
+}
+.h2portada{
+    font-family: "Montserrat Alternates";
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    margin-bottom: 20px;
+    text-align: center;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            text-align: start;
+            font-size: 94px;
+        }
+    }
+}
+.txtportada{
+    color: #000;
+    font-family: Roboto;
+    font-size: 30px;
+    font-style: bold;
+    font-weight: 800;
+    line-height: normal;
+    margin-bottom: 20px;
+    text-align: center;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            text-align: start;
+            font-size: 36px;
+        }
+    }
+}
+.txtp{
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 35px;
+}
+.border1{
+    border: 3px solid themes.$naranja;
+    padding: 10px;
+    @media only screen and (min-width: themes.$desktop){
+        &{
+            margin-top: -100px;
+        }
+    }  
+}
+.border2{
+    border: 3px solid themes.$verde;
+    padding: 10px;
+}
+.border3{
+    border: 3px solid themes.$naranja;
+    padding: 20px;
+}
+.caja_sesion{
+    text-align: center;
+    padding: 40px 30px;
+    border-radius: 5px;
+}
+.blog{
+    padding: 10px;
+}
+#form1{
+    padding: 10px;
+    justify-content: center;
+    color: black;
+    margin: auto;
+    align-items: center;
+    input{
+        width: 100%;
+        height: 40px;
+        margin-bottom: 10px;
+        border: none;
+        font-family: Roboto;
+        font-size: 16px;
+        background-color: themes.$naranja;
+        border-bottom: 1px solid black;
+    }
+    input::placeholder{
+        opacity: 0.7;
+        color: black;
+    }
+    select{
+        display: inline-block;
+        width: 100%;
+        font-family: Roboto;
+        font-size: 16px;
+        padding: 10px 0px;
+        opacity: 0.7;
+        color: black;
+        background-color: themes.$naranja;
+        border: none;
+        border-bottom: 1px solid black;
+    }
+}
+
+#btn4{
+    display: block; 
+    width: 140px;
+    padding: 10px 10px;
+    margin-top: 10px;
+    background-color: themes.$verde!important;
+    text-align: center;
+    border-bottom: none !important;
+    text-decoration: none;
+    font-weight: bold;
+}
+#form2{
+    padding: 10px;
+    font-family: Roboto;
+    font-size: 18px;
+    input{
+        width: 100%;
+        height: 50px;
+        margin-bottom: 10px;
+        border: none;
+        border-bottom: 1px solid black;
+    }
+    input::placeholder{
+        opacity: 0.7;
+        color: black;
+        font-weight: bold;
+    }
+}
+
+#btn2{
+    background-color: themes.$verde!important;
+    border-bottom: none !important;
+}
+#mensaje2{
+    height: 100px !important; 
+}
+
+/*ABOUT*/
+.portada_about{
+    height: 80vh;
+    padding: 80px;
+    background-image: url("../imagenes/portada_about.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            padding-top: 100px;
+            height: 90vh; 
+        }
+    }
+}
+.h2_about{
+    margin: auto;
+    color: black;
+    font-family: "Montserrat Alternates";
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    padding: 10px 0;
+    text-align: center;
+    background-color: #a9fd2a85;
+    @media only screen and (min-width: themes.$desktop){
+        &{
+            font-size: 94px;
+        }
+    }
+}
+.about_txtresaltado{
+    font-family: Kalam;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            font-size: 94px;
+        }
+    }
+}
+.foto_up{
+    margin-top: 0px;
+    @media only screen and (min-width: themes.$desktop){
+        &{
+            margin-top: -50px;
+        }
+        
+    }
+   
+}
+.cv{
+    position: absolute;
+    text-align: center;
+    padding-top: 50%;
+    background-color: #a9fd2a85;
+    width: inherit; 
+    height: inherit;
+    width: 100%;
+    border-radius: 10%;
+    transform: scale(0);
+}
+.entrenador1{
+    width: 499px;
+    height: 600px;
+    background-image: url("../imagenes/equipo1.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 10%;
+    display: inline-block;
+    position: relative; 
+    margin: 10px 1px;
+}
+.entrenador2{
+    width: 499px;
+    height: 600px;
+    background-image: url("../imagenes/equipo2.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 10%;
+    display: inline-block;
+    position: relative; 
+    margin: 10px 1px;
+}
+.entrenador3{
+    width: 499px;
+    height: 600px;
+    background-image: url("../imagenes/equipo3.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 10%;
+    display: inline-block;
+    position: relative; 
+    margin: 10px 1px;
+}
+.entrenador1:hover .cv{
+    transform: scale(1);
+    transition: all 1s;
+}
+.entrenador2:hover .cv{
+    transform: scale(1);
+    transition: all 1s;
+}
+.entrenador3:hover .cv{
+    transform: scale(1);
+    transition: all 1s;
+}
+/*CLASES*/
+.portada_clases{
+    height: 50vh;
+    padding: 50px;
+    background-image: url("../imagenes/c_portada.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            padding-top: 100px;
+            height: 80vh; 
+        }
+    }
+}
+.h2_clases{
+    text-align: center;
+    background-color: #a9fd2a85;
+    margin: auto;
+    width: 90%;
+    color: black;
+    font-family: "Montserrat Alternates";
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-align: center;
+    padding: 20px 0;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            width: 60%;
+            font-size: 94px;
+        }
+    }
+}
+.precios{
+    color: themes.$azul;
+    font-weight: bold;
+    font-size: 25px;
+    text-align: center;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+           text-align: left;
+        }
+    }
+
+}
+.h2_horarios{
+    color: #000;
+    font-family: Roboto;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-align: center;
+    padding: 20px 0;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            font-size: 36px;
+        }
+    }
+}
+#t_horarios{
+    width: 100%;
+    border-collapse: collapse;
+    @media only screen and (min-width: themes.$desktop){
+        &{
+            width: 80%;
+            margin: auto;
+        }
+    }  
+    th{
+        background-color: themes.$naranja;
+        padding: 10px;
+        text-align: center;
+    }
+    td{
+        padding: 10px;
+        text-align: center;
+    }
+    tr:nth-of-type(odd){
+        background-color: #ff8a677e;
+    }
+
+}
+.td_horas{
+    background-color: themes.$naranja; 
+}
+
+.w100-80{
+    width: 100%;
+   
+    @media only screen and (min-width: themes.$desktop){
+        &{
+            width: 80%;
+            margin: auto;
+        }
+    }  
+}
+
+
+/*BLOG*/
+.portada_blog{
+    height: 60vh;
+    padding: 50px;
+    background-image: url("../imagenes/portada_blog.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            padding-top: 100px;
+            height: 100vh; 
+        }
+    }
+}
+.h1_blog{
+    color: white;
+    font-family: "Montserrat Alternates";
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-align: center;
+    padding: 20px 0;
+    width: 90%;
+    margin: auto;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            font-size: 94px;
+            width: 60%;
+        }
+    }
+}
+
+
+
+/*CONTACTO*/
+.portada_contacto{
+    height: 60vh;
+    padding: 50px;
+    background-image: url("../imagenes/portada_contacto.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            padding-top: 100px;
+            height: 80vh; 
+        }
+    }
+}
+.h1_contacto{
+    font-family: "Montserrat Alternates";
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-align: center;
+    padding: 20px 0;
+    width: 90%;
+    margin: auto;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            font-size: 94px;
+            width: 60%;
+        }
+    }
+}
+#form3{
+    padding: 10px;
+    justify-content: center;
+    font-family: Roboto;
+    font-size: 18px;
+    color: black;
+    margin: auto;
+    align-items: center;
+    background-color: themes.$verde;
+    @media only screen and (min-width: themes.$tablet){
+        &{
+            margin-top: -90px;
+        }
+    }
+    input{
+        width: 100%;
+        height: 40px;
+        margin-bottom: 10px;
+        border: none;
+        background-color: themes.$verde;
+        border-bottom: 1px solid black;
+    }
+    input::placeholder{
+        opacity: 0.7;
+        color: black;
+        font-weight: bold;
+    }
+}
+#btn3{
+    display: block; 
+    width: 150px;
+    font-family: Roboto;
+    font-size: 18px;
+    padding: 10px 10px;
+    background-color: themes.$azul !important;
+    text-align: center;
+    border: none;
+    text-decoration: none;
+    color: white;
+    margin: auto;
+}
+
+@media (min-width: themes.$tablet){
+    .col-t-1{width: 8.33%;}
+	.col-t-2{width: 16.66%}
+	.col-t-3{width: 25%}
+	.col-t-4{width: 33%}
+	.col-t-5{width: 41%}
+	.col-t-6{width: 50%}
+	.col-t-7{width: 58.33%}
+	.col-t-8{width: 66%}
+	.col-t-9{width: 75%}
+	.col-t-10{width: 83.33%}
+	.col-t-11{width: 91.66%}
+	.col-t-12{width: 100%}
+    .mb-t-20{
+        margin-bottom: 20px;
+    }
+    .mb-t-50{
+        margin-bottom: 50px;
+    }
+    .p_bcol{
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .w-t-60{
+        width: 60%;
+    }
+}
+@media(min-width: themes.$desktop){
+.col-1{width: 8.33%;}
+.col-2{width: 16.66%}
+.col-3{width: 24%}
+.col-4{width: 33%}
+.col-5{width: 41.66%}
+.col-6{width: 50%}
+.col-7{width: 58.33%}
+.col-8{width: 66.66%}
+.col-9{width: 75%}
+.col-10{width: 83.33%}
+.col-11{width: 91.66%}
+.col-12{width: 100%}
+}
+.float_right{
+    float: right;
+}

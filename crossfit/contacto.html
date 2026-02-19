@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script type="text/javascript" src="js/jquery-3.7.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+
+    <link href="./css/hamburgers.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./css/estilos.css">
+
+</head>
+
+<body>
+    
+<div class="container">
+
+<div id="nav">
+    <h1 >Crossfit <br> Donostia</h1>
+    <div class="btn hamburger hamburger--vortex">
+        <div class="hamburger-box">
+        <div class="hamburger-inner hamburger--slider"></div>
+        </div>
+    </div>
+    <nav>
+            <ul>
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="about.html">NOSOTROS</a></li>
+                <li><a href="clases.html">CLASES</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contacto.html"> CONTACTO</a></li>
+            </ul>
+  
+    </nav>
+</div>
+<header class="portada_contacto">
+    <div class="flexi">
+        <div class="col-4 col-t-4 col-m-12"></div>
+        <div class="col-8 col-t-8 col-m-12 ">
+            <h1 class="h1_contacto">¿En qué podemos <span class="h1_txtresaltado">ayudarte?</span></h1>
+        </div>
+    </div>
+</header>  
+
+<main>
+    <section class="w90 p50"> 
+        <h2 class="ocultar">Ubicación gimnasio</h2>
+        <article class="flexi">
+            <h3 class="ocultar">Datos contacto gimnasio</h3>
+            <div class="col-m-12 col-t-6 col-6 border3 txtcenter">
+                <h4>Dirección</h4>
+                <p>Edificio Eguzki, Barrio de Igara 30, Donostia 20003</p>
+                <h4>Horario</h4>
+                <p>De lunes a sábado, de 6:00 a 22:00</p>
+                <h4>Teléfono</h4>
+                <p>666 555 444</p>
+            </div>
+            <div class="col-m-12 col-t-5 col-5">
+                <img src="imagenes/contacto_mapa.jpg" alt="mapa crossfitdonostia" title="Mapa Crossfit Donostia">
+            </div>
+        </article>
+    </section>
+
+    <section class="bcol3 p50"> 
+        <h2 class="ocultar">Apuntarse a nuestro gimnasio</h2>
+        <article class="flexi w90">
+            <div class="col-m-12 col-t-6 col-6 txtwhite txtcenter border2">
+                <h3 class="txtwhite">¿Quieres dejarnos un mensaje?</h3>
+                <p>Te responderemos en 48 horas y, si podemos, lo haremos antes. Gracias.</p>
+                <p>Si prefieres escribirnos directamente este es nuestro correo: hola@crossfitdonostia.com</p>
+                <p>María será la persona del equipo que te responda.</p>
+            </div>
+            <div class="col-m-12 col-t-5 col-5">
+                <form id="form3" action="" method="post">
+                    <input type="text" name="name" placeholder="Nombre" required>
+                    <input type="text" name="email" placeholder="Email" required>
+                    <input type="text" name="telefono" placeholder="Teléfono" required>
+                    <input id="mensaje2" type="text" name="mensaje" placeholder="Mensaje" required>
+                    <input id="btn3" type="submit" name="submit" id="submit" value="Enviar">
+                </form>
+            </div>
+        </article>
+    </section>
+</main>
+    <footer class="flexi">
+<div class="col-4">
+
+</div>
+<div class="col-4">
+ 
+    <a href="">Política de privacidad</a> <br>
+    <a href="">Política de cookies</a> <br>
+    <a href="">Aviso legal</a>
+</div>
+<div class="col-4">
+    <p>Edificio Eguzki, Barrio de Igara 30, Donostia 20003</p>
+    <p>666 555 444</p>
+    <p>crossfitdonostia@gmail.com</p>
+</div>
+    </footer>
+ 
+</div>
+
+
+<script>
+    $(document).ready(function(){
+    // cuando clickamos en la hamburguesa mostrar menu
+        $(".btn").click(function(){
+                $("nav").slideToggle();
+            });
+    // para que cierre el menu (siempre y cuando programemos todo en una onepage, si no, por defecto se cerrará al cambiar de pag.), solo en resolución menor que 640px
+            $("nav ul li a").click(function(){
+                if ( $(window).width() <= 640 /*este número va unido al número que hayamos puesto en @media móvil */ ){
+                $("nav").slideUp();
+                }
+            });
+    });
+</script>
+</body>
